@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Cup Co</title>
+<meta name="claude:search" content="Shop website for Cup Co, a maker of stoneware cups. Visitors pick a glaze, compare six cup sizes drawn to scale, add cups to a basket and read café pricing and care answers. Bold flat colour fields in pink, cobalt, tomato and butter with large illustrated cups. Also: storefront, online store, mug shop landing page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gabarito:wght@600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1b1420);--ink:light-dark(#1d1430,#fbf3f8);--soft:light-dark(#5c5270,#c6b8cd);--line:light-dark(#e6dfec,#43364c);--cobalt:#2443d8;--pink:#ffb9cd;--dark:#1d1430;--f:#ffb9cd;--ft:#1d1430}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.logo,.num{font-family:Gabarito,Figtree,system-ui,sans-serif;line-height:1.05;margin:0;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,60px)}h2{font-size:clamp(32px,4vw,46px)}h3{font-size:24px}
+p{margin:0;max-width:60ch}a{color:inherit}
+.band{padding:clamp(48px,7vw,96px) max(20px,calc((100vw - 1240px)/2),4vw)}
+button,.btn{font:600 16px/1.2 Figtree,system-ui,sans-serif;min-height:46px;padding:12px 20px;border:0;border-radius:99px;cursor:pointer;background:var(--dark);color:#fff;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{opacity:.87}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+header{position:sticky;top:0;z-index:5;background:var(--f);color:var(--ft);display:flex;align-items:center;gap:8px 26px;padding:12px max(20px,calc((100vw - 1240px)/2),4vw);transition:background .35s}
+.logo{font-size:28px;text-decoration:none;margin-right:auto}
+nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:600;padding:10px 0}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.hero{background:var(--f);color:var(--ft);transition:background .35s;overflow:clip;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);padding-block:0;gap:20px}
+.hero>div{position:relative;z-index:1;padding:clamp(28px,6vw,84px) 0 48px;display:grid;gap:22px;align-content:start}
+.hero p{font-size:19px;max-width:36ch}
+.hero>svg{width:100%;align-self:end;display:block;overflow:visible}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.ghost{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.sw{display:flex;gap:4px;margin-left:-7px}
+.sw button{width:44px;height:44px;min-height:0;padding:0;background:none;border-radius:50%}
+.sw i{width:28px;height:28px;border-radius:50%;background:var(--g);box-shadow:0 0 0 1.5px #1d143055}
+.sw [aria-pressed=true] i{box-shadow:0 0 0 3px var(--ring,var(--bg)),0 0 0 6px var(--rink,var(--ink))}
+.hero .sw{--ring:var(--f);--rink:var(--ft)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 40px;margin-bottom:32px}
+.top p{color:var(--soft);max-width:44ch}
+.shop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 24px}
+.shop article{display:grid;gap:8px;align-content:start}
+.pic{border-radius:18px;overflow:hidden;transition:background .3s}.pic svg{display:block;width:100%}
+.nm{display:flex;justify-content:space-between;gap:12px;margin-top:8px}.nm .num{font-size:24px}
+.shop p{color:var(--soft);font-size:16px}
+.act{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.shop .act>button{background:var(--ink);color:var(--bg)}
+.note{font-size:14px;color:var(--soft);margin-top:32px}
+.size{background:var(--cobalt);color:#fff}.size .top p{color:#e4e8ff}
+.shelf{--u:calc(min(92vw,1240px)/860);display:grid;grid-template-columns:repeat(6,auto);justify-content:space-between;row-gap:28px}
+.shelf div{display:grid;justify-items:center}
+.shelf svg{width:calc(var(--w)*var(--u));display:block;align-self:end}
+.shelf span{border-top:6px solid #ffd35c;width:100%;text-align:center;padding:14px 4px 0;font-size:15px;line-height:1.3}
+.shelf .num{display:block;font-size:clamp(22px,2.6vw,32px);margin-bottom:4px}
+.shelf{align-items:end}
+.cafe{background:#ffd35c;color:var(--dark);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end;padding-bottom:0;overflow:clip}
+.cafe>div{padding-bottom:clamp(48px,7vw,96px);display:grid;gap:20px}.cafe>svg{width:100%;display:block;overflow:visible}
+.tier{display:grid;gap:8px}
+.tier div{background:var(--dark);color:#fff;border-radius:0 12px 12px 0;padding:10px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px;white-space:nowrap}
+.tier .num{font-size:clamp(20px,2.4vw,26px)}.tier span{flex:none}
+.care{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:28px clamp(28px,6vw,96px)}
+details{border-top:2px solid var(--line)}details:last-child{border-bottom:2px solid var(--line)}
+summary{font:600 20px/1.3 Gabarito,sans-serif;padding:18px 0;cursor:pointer;display:flex;justify-content:space-between;gap:16px;list-style:none}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:26px;line-height:1}[open]>summary::after{content:"–"}
+details p{padding-bottom:20px;color:var(--soft)}
+footer{background:#f0442c;color:var(--dark);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:28px}
+footer .logo{font-size:clamp(64px,13vw,170px);line-height:.85;margin:0}
+footer div{display:grid;gap:6px;font-weight:600}
+dialog{border:0;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(430px,100vw);max-width:none;padding:24px;background:var(--bg);color:var(--ink)}
+dialog[open]{display:flex;flex-direction:column;gap:16px}dialog::backdrop{background:#1d143099}
+.top2{display:flex;justify-content:space-between;align-items:center}
+#items{flex:1;overflow:auto;display:grid;gap:14px;align-content:start}
+.it{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:14px;align-items:center}.it .pic{border-radius:12px}
+.it b{display:block}.it small{font-size:14px;color:var(--soft)}
+.q{display:flex;align-items:center;gap:4px;margin-left:-8px}.q button{width:44px;min-height:44px;padding:0;font-size:22px;background:none;color:inherit}
+.tot{display:flex;justify-content:space-between;border-top:2px solid var(--line);padding-top:16px}
+dialog .btn,#pay,#shut{background:var(--ink);color:var(--bg)}
+@media(max-width:860px){.shop{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){header{flex-wrap:wrap}nav{order:3;width:100%;justify-content:space-between;gap:10px}nav a{padding:6px 0}
+.hero,.cafe,.care{grid-template-columns:minmax(0,1fr)}.hero>div{padding-bottom:0}.cafe>div{padding-bottom:0}
+.shelf{--u:calc(88vw/440);grid-template-columns:repeat(3,auto)}}
+@media(max-width:480px){.shop{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<header><a class="logo" href="#top">Cup Co</a>
+<nav aria-label="Main"><a href="#shop">Shop</a><a href="#sizes">Sizes</a><a href="#cafes">For cafés</a><a href="#care">Care</a></nav>
+<button id="open">Basket (<span id="n">0</span>)</button></header>
+<main id="top">
+<section class="band hero"><div>
+<h1>A good cup for every size of coffee</h1>
+<p>Stoneware cups in six sizes and four glazes, from a one-gulp espresso to a mug that lasts all morning.</p>
+<div style="display:grid;gap:4px"><span>Glaze: <b id="gn"></b></span><span class="sw" id="hs"></span></div>
+<div class="row"><a class="btn" href="#shop">Shop the cups</a><button class="ghost" id="ha">Add this mug, $32</button></div>
+</div><svg id="hero" viewBox="-95 -152 190 172" role="img" aria-label="A large glazed mug of coffee on a table in window light"></svg></section>
+
+<section class="band" id="shop"><div class="top"><h2>The cups</h2><p>Every shape comes in every glaze. Tap a colour to see it.</p></div>
+<div class="shop" id="grid"></div><p class="note">Sample range, prices and policies throughout, ready to be swapped for the real ones.</p></section>
+
+<section class="band size" id="sizes"><div class="top"><h2>Find your size</h2><p>All six, drawn to the same scale. The number is how much each holds when filled to just below the rim.</p></div><div class="shelf" id="shelf"></div></section>
+
+<section class="band cafe" id="cafes"><div><h2>Stock your café</h2><p>Mix any shapes and glazes in one order. The discount comes off the whole order, and replacements for broken cups keep your rate.</p>
+<div class="tier"><div style="width:58%"><span>24+ cups</span><span class="num">10% off</span></div><div style="width:76%"><span>72+ cups</span><span class="num">15% off</span></div><div style="width:100%"><span>144+ cups</span><span class="num">20% off</span></div></div>
+<p>Write to <b>cafes@cupco.example</b> with your quantities.</p></div>
+<svg id="stack" viewBox="-120 -232 240 232" role="img" aria-label="Stacks of cups in mixed glazes"></svg></section>
+
+<section class="band care" id="care"><div><h2>Care and questions</h2></div><div>
+<details open><summary>Can they go in the dishwasher?</summary><p>Yes, on either rack. Leave a little space between cups so the rims don't knock together.</p></details>
+<details><summary>Are they microwave safe?</summary><p>Yes. The handle can get warm on longer heats, so check it before you grab it.</p></details>
+<details><summary>How do I get coffee stains out?</summary><p>Fill the cup with warm water and a spoonful of baking soda, leave it for 15 minutes, then wipe and rinse.</p></details>
+<details><summary>What if one arrives broken?</summary><p>Send a photo within 14 days and we'll post a replacement. You don't need to return the pieces.</p></details>
+<details><summary>Can I return a cup?</summary><p>Unused cups can come back within 30 days for a refund.</p></details></div></section>
+</main>
+<footer class="band"><p class="logo">Cup Co</p><div><a href="#shop">Shop the cups</a><a href="#cafes">Café orders</a><a href="#care">Care and returns</a><span>hello@cupco.example</span></div></footer>
+
+<dialog id="bag" aria-label="Basket"><div class="top2"><h2>Basket</h2><button id="shut">Close</button></div><div id="items"></div>
+<div class="tot"><b>Subtotal</b><span class="num" id="sum" style="font-size:26px"></span></div><button id="pay">Check out</button><p id="msg" role="status" style="font-size:15px"></p></dialog>
+
+<script>{
+const $=i=>document.getElementById(i);
+// Glazes: g glaze, s shadow side, f field behind the cup, t text on that field
+const G={cobalt:{n:'Cobalt',g:'#2443d8',s:'#182d9c',f:'#ffb9cd',t:'#1d1430'},tomato:{n:'Tomato',g:'#f0442c',s:'#b92a1b',f:'#b5dcff',t:'#1d1430'},butter:{n:'Butter',g:'#ffd35c',s:'#e6a93a',f:'#c8b3ff',t:'#1d1430'},milk:{n:'Milk',g:'#fffaf5',s:'#d3cde4',f:'#2443d8',t:'#ffffff'}};
+// Cups, in millimetres: t rim, b base, h height, r/m side curve, k handle reach
+const C=[
+{id:'tiny',n:'Tiny',ml:60,p:18,use:'Espresso',d:'One shot, thick walls, gone in three sips.',t:60,b:36,h:56,r:.25,m:.8,k:22,g:'tomato'},
+{id:'short',n:'Short',ml:130,p:22,use:'Cortado',d:'No handle. Sits neatly in the palm.',t:74,b:48,h:68,r:.3,m:.7,k:0,g:'butter'},
+{id:'wide',n:'Wide',ml:200,p:28,use:'Flat white',d:'Low and round, with room to pour a pattern.',t:98,b:46,h:62,r:.3,m:.85,k:28,g:'cobalt'},
+{id:'bowl',n:'Bowl',ml:300,p:30,use:'Tea, matcha',d:'A two-handed cup for slow drinks.',t:114,b:50,h:72,r:.3,m:.7,k:0,g:'milk'},
+{id:'everyday',n:'Everyday',ml:350,p:32,use:'Filter coffee',d:'The straight-sided mug you reach for first.',t:86,b:70,h:96,r:.1,m:.98,k:36,g:'cobalt'},
+{id:'big',n:'Big',ml:480,p:38,use:'All morning',d:'Extra depth and a four-finger handle.',t:96,b:78,h:112,r:.1,m:.98,k:40,g:'tomato'}];
+let uid=0;
+const cup=(c,k,full=1)=>{const g=G[k],i='c'+uid++,T=c.t/2,B=c.b/2,h=c.h,e=c.t*.115,x=T*c.m+B*(1-c.m),
+body=`M${-T} ${-h}C${-T} ${-h*c.r} ${-x} 0 ${-B} 0Q0 ${B*.26} ${B} 0C${x} 0 ${T} ${-h*c.r} ${T} ${-h}Z`,
+hd=`M${T*.95} ${-h*.8}C${T+c.k*1.25} ${-h*.92} ${T+c.k*1.2} ${-h*.2} ${T*.86} ${-h*.27}`;
+return `<g><clipPath id="${i}"><path d="${body}"/></clipPath>${c.k?`<path d="${hd}" fill="none" stroke="${g.s}" stroke-width="11"/><path d="${hd}" fill="none" stroke="${g.g}" stroke-width="6" transform="translate(-1.2 -1.8)"/>`:''}
+<path d="${body}" fill="${g.g}"/><g clip-path="url(#${i})"><path d="M${T*.42} ${-h}C${T*.5} ${-h*.4} ${T*.3} -4 ${-B*.5} 12H${T+9}V${-h}Z" fill="${g.s}"/><path d="M${-T*.78} ${-h*.8}C${-T*.78} ${-h*.5} ${-T*.76} ${-h*.42} ${-T*.7} ${-h*.32}" fill="none" stroke="#fff" stroke-opacity="${k=='milk'?1:.55}" stroke-width="${c.t*.05}" stroke-linecap="round"/>
+<path d="M${-T} -5Q0 ${B*.17-3} ${T} -5V20H${-T}Z" fill="#d99a72"/><path d="M${B*.3} -3L${T} -7V20H0Z" fill="#b87650"/></g>
+<ellipse cy="${-h}" rx="${T}" ry="${e}" fill="${g.g}"/><ellipse cy="${-h}" rx="${T}" ry="${e}" fill="#fff" opacity=".28"/><ellipse cy="${-h+.6}" rx="${T-3.4}" ry="${e-2.2}" fill="${g.s}"/>
+${full?`<clipPath id="${i}r"><ellipse cy="${-h+.6}" rx="${T-3.4}" ry="${e-2.2}"/></clipPath><g clip-path="url(#${i}r)"><ellipse cy="${-h+4}" rx="${T-4}" ry="${e-2}" fill="#5a2c1c"/><ellipse cx="${-T*.2}" cy="${-h+4.6}" rx="${T*.6}" ry="${e*.5}" fill="#8a4a2a"/></g>`:''}</g>`};
+const sh=(c,o=.2)=>`<path d="M${-c.b*.45} -2L${c.t*1.5+c.k} 7Q${c.t*1.6+c.k} 14 ${c.t} 14L${-c.b*.2} 7Z" fill="#1d1430" opacity="${o}"/>`;
+const by=i=>C.find(c=>c.id==i),money=n=>'$'+n.toLocaleString('en-US');
+const pic=(c,k)=>`<svg viewBox="-85 -132 170 156" aria-hidden="true"><rect x="-85" y="-16" width="170" height="40" fill="#1d1430" opacity=".13"/><g transform="translate(${-c.k*.4})">${sh(c)}${cup(c,k)}</g></svg>`;
+const sws=k=>Object.keys(G).map(i=>`<button data-g="${i}" aria-label="${G[i].n} glaze" aria-pressed="${i==k}" style="--g:${G[i].g}"><i></i></button>`).join('');
+
+let hg='cobalt';
+const hero=()=>{const g=G[hg],c=by('everyday'),r=document.documentElement.style;r.setProperty('--f',g.f);r.setProperty('--ft',g.t);
+$('gn').textContent=g.n;$('hs').innerHTML=sws(hg);
+const o=Object.keys(G).filter(k=>k!=hg);
+$('hero').innerHTML=`<g fill="#fff" opacity=".3"><path d="M-62 -150L-8 -150L20 -92L-34 -92Z"/><path d="M-2 -150L52 -150L80 -92L26 -92Z"/><path d="M-31 -86L23 -86L51 -28L-3 -28Z"/><path d="M29 -86L83 -86L111 -28L57 -28Z"/></g>
+<rect x="-3000" y="-28" width="6000" height="400" fill="#1d1430" opacity=".14"/><rect x="-3000" y="-28" width="6000" height="1.2" fill="#fff" opacity=".4"/>
+<g transform="translate(66 -14) scale(.82)">${sh(by('short'))}${cup(by('short'),o[0],0)}<g transform="translate(0 -36)">${cup(by('short'),o[1],0)}</g></g>
+<g transform="translate(-20 6) scale(1.22)">${sh(c,.24)}${cup(c,hg)}</g>`};
+$('hs').onclick=e=>{const b=e.target.closest('[data-g]');if(b){hg=b.dataset.g;hero();$('hs').querySelector(`[data-g=${hg}]`).focus()}};
+hero();
+
+const pick=Object.fromEntries(C.map(c=>[c.id,c.g]));
+$('grid').innerHTML=C.map(c=>`<article data-c="${c.id}"><div class="pic" style="background:${G[c.g].f}">${pic(c,c.g)}</div><div class="nm"><h3>${c.n}</h3><span class="num">${money(c.p)}</span></div><p>${c.d} ${c.ml}&nbsp;ml.</p><div class="act"><span class="sw">${sws(c.g)}</span><button data-add>Add to basket</button></div></article>`).join('');
+$('grid').onclick=e=>{const a=e.target.closest('article'),b=e.target.closest('button');if(!b)return;const c=by(a.dataset.c);
+if(b.dataset.g){const k=pick[c.id]=b.dataset.g,p=a.querySelector('.pic');p.style.background=G[k].f;p.innerHTML=pic(c,k);a.querySelectorAll('[data-g]').forEach(x=>x.setAttribute('aria-pressed',x==b))}else add(c.id,pick[c.id])};
+
+$('shelf').innerHTML=C.map((c,i)=>{const w=c.t+c.k*1.1+8;return `<div style="--w:${w}"><svg viewBox="${-c.t/2-4} ${-c.h-16} ${w} ${c.h+23}" aria-hidden="true">${cup(c,['tomato','butter','milk'][i%3])}</svg><span><b class="num">${c.ml} ml</b>${c.use}<br>${c.n}</span></div>`}).join('');
+
+const S=by('short'),ks=Object.keys(G).filter(k=>k!='butter');
+$('stack').innerHTML=`<rect x="-3000" y="-24" width="6000" height="60" fill="#1d1430" opacity=".12"/>`+[[-72,3],[8,5],[84,2]].map(([x,n],j)=>`<g transform="translate(${x} -10)">${sh(S,.16)}${Array.from({length:n},(_,i)=>`<g transform="translate(${i%2?1.5:-1} ${-i*31})">${cup(S,ks[(i+j)%3],0)}</g>`).join('')}</g>`).join('');
+
+let bag=[];try{const b=JSON.parse(localStorage.getItem('cupco-bag'));if(Array.isArray(b))bag=b.filter(x=>by(x.c)&&G[x.g]&&x.q>0)}catch{}
+const draw=()=>{try{localStorage.setItem('cupco-bag',JSON.stringify(bag))}catch{}
+$('n').textContent=bag.reduce((a,x)=>a+x.q,0);$('sum').textContent=money(bag.reduce((a,x)=>a+x.q*by(x.c).p,0));$('pay').disabled=!bag.length;$('pay').style.opacity=bag.length?1:.4;$('msg').textContent='';
+$('items').innerHTML=bag.map((x,i)=>{const c=by(x.c),l=`${c.n} in ${G[x.g].n}`;return `<div class="it"><div class="pic" style="background:${G[x.g].f}">${pic(c,x.g)}</div><div><b>${c.n}</b><small>${G[x.g].n}, ${c.ml} ml</small><div class="q"><button data-i="${i}" data-d="-1" aria-label="Remove one ${l}">−</button><span>${x.q}</span><button data-i="${i}" data-d="1" aria-label="Add one ${l}">+</button></div></div><b>${money(c.p*x.q)}</b></div>`}).join('')||'<p>Your basket is empty. Pick a cup and it will show up here.</p>'};
+function add(c,g){const x=bag.find(x=>x.c==c&&x.g==g);x?x.q++:bag.push({c,g,q:1});draw();$('bag').showModal()}
+$('items').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const {i,d}=b.dataset;bag[i].q+=+d;bag=bag.filter(x=>x.q>0);draw();($('items').querySelector(`[data-i="${i}"][data-d="${d}"]`)||$('shut')).focus()};
+$('ha').onclick=()=>add('everyday',hg);$('open').onclick=()=>$('bag').showModal();$('shut').onclick=()=>$('bag').close();
+$('bag').onclick=e=>{if(e.target==$('bag')&&e.clientX<$('bag').getBoundingClientRect().left)$('bag').close()};
+$('pay').onclick=()=>$('msg').textContent="Online payment isn't connected yet, so no order has been placed. Your basket is saved in this browser.";
+draw();
+}</script></body></html>
